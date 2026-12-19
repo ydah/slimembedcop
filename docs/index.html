@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lint Ruby inside Slim templates | slimembedcop</title>
+  <meta name="description" content="RuboCop runner for Ruby code embedded in Slim.">
+  <link rel="icon" href="./gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="./"><img src="./gem.svg" width="36" height="36" alt="">slimembedcop</a>
+    <a href="https://github.com/ydah/slimembedcop">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1>Lint Ruby inside Slim templates</h1>
+    <p>RuboCop runner for Ruby code embedded in Slim.</p>
+    <div class="actions">
+      <a class="primary" href="#start">Get started <span aria-hidden="true">→</span></a>
+      <a href="https://github.com/ydah/slimembedcop#readme">Read the docs</a>
+    </div>
+  </div>
+  <div class="start" id="start">
+    <section>
+      <h2>Quick start</h2>
+      <p>Install from RubyGems with Ruby ≥ 2.7.0.</p>
+      <pre><code>gem install slimembedcop</code></pre>
+      <a href="https://github.com/ydah/slimembedcop#installation">Installation on GitHub</a>
+      <a href="https://rubygems.org/gems/slimembedcop">Releases on RubyGems</a>
+    </section>
+    <section class="example">
+      <h2>Example <small>Ruby</small></h2>
+      <pre tabindex="0"><code>ruby:
+  message = "world"
+html
+  head
+    title Slim Samples
+  body
+    ruby:
+      if some_var = true
+        do_something
+      end
+    h1 Hello, #{message}
+ruby:
+  do_something /pattern/i</code></pre>
+      <a href="https://github.com/ydah/slimembedcop#usage">View example on main <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/slimembedcop">RubyGems</a>
+  <a href="https://github.com/ydah/slimembedcop#readme">README</a>
+  <a href="https://github.com/ydah/slimembedcop/issues">Issues</a>
+</footer>
+</body>
+</html>
