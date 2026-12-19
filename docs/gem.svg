@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>slimembedcop</title>
-  <path fill="#2199a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3bd8c6" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#185f7b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#29d1ce" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M25 40l10 10 21-23 M55 42v12H24V26h17" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>slimembedcop — A lint check inside template tags</title>
+  <path stroke="#198E84" stroke-width="8" fill="none" d="M26 17 6 50 26 83M74 17 94 50 74 83"/>
+  <g transform="rotate(12 50 50)"><rect fill="#374C77" x="29" y="27" width="42" height="46" rx="6"/><path stroke="#90E7D2" stroke-width="5" fill="none" d="M37 48 46 58 63 39"/></g>
 </svg>
