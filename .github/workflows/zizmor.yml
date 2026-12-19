@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/**'
+      - '.github/dependabot.yml'
       - '.github/actions/**'
       - 'action.yml'
       - 'action.yaml'
@@ -15,6 +16,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/**'
+      - '.github/dependabot.yml'
       - '.github/actions/**'
       - 'action.yml'
       - 'action.yaml'
