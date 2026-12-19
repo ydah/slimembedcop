@@ -1,4 +1,7 @@
 name: CodeSpell
+permissions:
+  contents: read
+
 on:
   - pull_request
 jobs:
@@ -6,9 +9,11 @@ jobs:
     name: CodeSpell
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: CodeSpell
-        uses: codespell-project/actions-codespell@master
+        uses: codespell-project/actions-codespell@9943f5032e15e8c80f44b1196bdb4b85414d6e23
         with:
           check_filenames: true
           ignore_words_file: .codespellignore
