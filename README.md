@@ -1,9 +1,28 @@
+<div align="center">
+
 # SlimEmbedCop
 
-[![Gem Version](https://badge.fury.io/rb/slimembedcop.svg)](https://badge.fury.io/rb/slimembedcop)
-[![CI](https://github.com/ydah/slimembedcop/actions/workflows/ci.yml/badge.svg)](https://github.com/ydah/slimembedcop/actions/workflows/ci.yml)
-[![RubyDoc](https://img.shields.io/badge/%F0%9F%93%9ARubyDoc-documentation-informational.svg)](https://www.rubydoc.info/gems/slimembedcop)
+<p align="center">
+  <a href="https://rubygems.org/gems/slimembedcop"><img src="https://img.shields.io/gem/v/slimembedcop?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/slimembedcop"><img src="https://img.shields.io/gem/dt/slimembedcop?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="slimembedcop.gemspec"><img src="https://img.shields.io/badge/Ruby-2.7%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 2.7.0"></a>
+  <a href="https://github.com/ydah/slimembedcop/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slimembedcop/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/ydah/slimembedcop/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slimembedcop/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/slimembedcop/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slimembedcop/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/slimembedcop/issues"><img src="https://img.shields.io/github/issues/ydah/slimembedcop?style=flat-square&amp;label=issues" alt="Open issues"></a>
+  <a href="https://www.rubydoc.info/gems/slimembedcop"><img src="https://img.shields.io/badge/%F0%9F%93%9ARubyDoc-documentation-informational.svg" alt="RubyDoc"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#configuration">Configuration</a> · <a href="#license">License</a>
+</p>
+
+</div>
 
 [RuboCop](https://github.com/rubocop/rubocop) runner for [Ruby code embedded in Slim](https://github.com/slim-template/slim#embedded-engines-markdown-).
 
