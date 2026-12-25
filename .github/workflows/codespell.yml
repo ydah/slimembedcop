@@ -13,7 +13,7 @@ jobs:
         with:
           persist-credentials: false
       - name: CodeSpell
-        uses: codespell-project/actions-codespell@9943f5032e15e8c80f44b1196bdb4b85414d6e23
+        uses: codespell-project/actions-codespell@766731a2052c06c7b75e16f00028f102bb0e3922
         with:
           check_filenames: true
           ignore_words_file: .codespellignore
